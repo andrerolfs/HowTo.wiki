@@ -1,3 +1,3 @@
-#Hot Keys
+# Hot Keys
 
 Option 7 : |
