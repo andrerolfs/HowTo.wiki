@@ -1,1 +1,3 @@
 Welcome to the HowTo wiki!
+
+I use this wiki to store some needful things... 
