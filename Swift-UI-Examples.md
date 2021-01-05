@@ -25,3 +25,7 @@
 If a view is defined as a variable, it can be a read-only computed property.
 
 In this case it is a variable, because it can change its value if its dependencies change their value, but it is computed, not set.
+
+Examples :
+
+https://www.hackingwithswift.com/quick-start/swiftui/how-to-create-a-list-of-dynamic-items
