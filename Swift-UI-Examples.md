@@ -20,8 +20,8 @@
           Text("This is screen 2")
     }
 
-# why can a view use a return statement?
+# Why can a view have a return statement?
 
-If a view is defined ad variable, it can be a read-only computed property.
+If a view is defined as a variable, it can be a read-only computed property.
 
-In this case it is a variable, because it can change its balue if its dependencirs change their value, but it is computed, not set.
+In this case it is a variable, because it can change its value if its dependencies change their value, but it is computed, not set.
