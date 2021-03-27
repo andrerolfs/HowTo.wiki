@@ -1,3 +1,9 @@
+##### Table of Contents 
+
+[Navigation Example 1](#navigation-example-1)
+
+[Why can a view have a return statement?](#why-can-a-view-have-a-return-statement)
+
 # Navigation Example 1
 
 ## View 1
